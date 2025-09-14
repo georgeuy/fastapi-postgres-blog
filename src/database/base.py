@@ -1,5 +1,5 @@
 from src.database.base_class import Base
 
-# importa modelos
-
 from src.models.author import Author
+from src.models.post import Post
+from src.models.tag import Tag

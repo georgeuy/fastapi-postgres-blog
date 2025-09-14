@@ -9,7 +9,8 @@ from dotenv import load_dotenv
 
 from src.database.base_class import Base
 from src.models.author import Author
-# Cargar modelos, Post, Tag
+from src.models.post import Post
+from src.models.tag import Tag
 
 
 load_dotenv()
